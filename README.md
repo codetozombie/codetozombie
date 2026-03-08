@@ -1,62 +1,56 @@
 ## Hi there 👋 I'm Albert Amoako
 
-A dedicated software engineer with a strong focus on backend and scalable systems. I love crafting efficient APIs, experimenting with cloud-native technologies, and applying AI to practical solutions.
-My journey has evolved from simple scripts to production-grade services. I value performance, clean code, and user-centric design.
+I'm a Machine Learning Engineer and Software Developer with a strong focus on backend architecture. I love building scalable APIs and intelligent, data-driven systems. I bridge the gap between robust server-side frameworks and advanced predictive modeling—whether that means engineering a web application or building hybrid architectures for NLP, image processing, and time-series forecasting.
 
-## What I'm Focused On Right Now
+## 🚀 What I'm Focused On Right Now
 
-* **Web Development:** Building robust, scalable services.
-* **Cloud Native:** Exploring Kubernetes and serverless architectures.
-* **Java & JS Ecosystems:** Deepening expertise in Spring Boot and Node.js.
-* **Practical ML:** Integrating predictive models into web apps.
+* **Backend Engineering:** Building reliable and scalable systems using Laravel, Django, CodeIgniter, and Express.js.
+* **Machine Learning & AI:** Training and deploying models with PyTorch and traditional ML frameworks.
+* **Specialized Domains:** Deep diving into Natural Language Processing (NLP) and Image Processing.
+* **Model Optimization:** Fine-tuning hyperparameters using advanced meta-heuristic algorithms like Grey Wolf Optimizer (GWO), Whale Optimization Algorithm (WOA), and Arithmetic Optimization Algorithm (AOA).
 
-## Tech Stack
+## 🛠️ Tech Stack
 
-### Languages
+### Machine Learning & Data
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
 </p>
 
 ### Backend
 <p>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white" alt="CodeIgniter" />
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
 </p>
 
 ### Frontend
 <p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js" />
 </p>
 
-### Tools & DevOps
+### Databases
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/generic_CI/CD-555555?style=for-the-badge" alt="generic CI/CD" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
 </p>
 
-## GitHub Activity
+## 📈 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=codetozombie&show_icons=true&locale=en&theme=tokyonight" alt="Albert's GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=codetozombie&theme=tokyonight" alt="Albert's GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=codetozombie&show_icons=true&locale=en&theme=tokyonight&hide_border=true" alt="Albert's GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=codetozombie&theme=tokyonight&hide_border=true" alt="Albert's GitHub Streak" />
 </p>
 
-## Let's Connect
-* 🌐 **LinkedIn:** [Albert Amoako](https://linkedin.com/in/YOUR_LINKEDIN_URL) (update this link)
-* 🐦 **Twitter:** [@Albert_Code](https://twitter.com/YOUR_TWITTER_HANDLE) (update this link)
+## 🤝 Let's Connect
 
-## Dev Thought
+* 💼 **LinkedIn:** [Albert Amoako](https://www.linkedin.com/in/codetozombie)
 
-> "Ideas don't disappear. They change form, they merge with other ideas." — *Bob Frankston*
+## 💡 Dev Thought
+
+> "Machine learning is the science of getting computers to act without being explicitly programmed." — *Andrew Ng*
